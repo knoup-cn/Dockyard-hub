@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "name": "Dockyard Hub",
+  "apps": [
+    {
+      "id": "hello",
+      "name": "Hello",
+      "description": "输入名字并生成问候，体验 Dockyard 应用交互。",
+      "repository": "knoup-cn/hello",
+      "tag": "v0.1.0"
+    }
+  ]
+}
