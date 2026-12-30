@@ -8,6 +8,13 @@
       "description": "输入名字并生成问候，体验 Dockyard 应用交互。",
       "repository": "knoup-cn/hello",
       "tag": "v0.1.0"
+    },
+    {
+      "id": "db",
+      "name": "数据库",
+      "description": "连接 SQLite、MySQL、PostgreSQL 和 Redis，管理配置并执行命令。",
+      "repository": "knoup-cn/dy-db",
+      "tag": "v0.1.0"
     }
   ]
 }
