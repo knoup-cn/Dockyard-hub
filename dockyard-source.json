@@ -15,6 +15,13 @@
       "description": "连接 SQLite、MySQL、PostgreSQL 和 Redis，管理配置并执行命令。",
       "repository": "knoup-cn/dy-db",
       "tag": "v0.1.0"
+    },
+    {
+      "id": "ssh",
+      "name": "SSH 连接",
+      "description": "管理保存的 SSH 连接，识别 WSL2，并在系统终端中连接。",
+      "repository": "knoup-cn/dy-ssh",
+      "tag": "v0.1.0"
     }
   ]
 }
